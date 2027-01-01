@@ -5,4 +5,4 @@ while num != 0:
     num //= 10
     count += 1
 
-    print("The number of digits in the number is:", count)s
+    print("The number of digits in the number is:", count)
